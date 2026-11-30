@@ -1,5 +1,5 @@
 name: build
-id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT'
+
 on:
   push:
   pull_request:
