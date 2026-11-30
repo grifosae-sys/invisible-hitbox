@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "invisible-hitbox",
+  "version": "${version}",
+  "name": "Invisible Hitbox",
+  "description": "Muestra la hitbox de las entidades invisibles.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.invisiblehitbox.InvisibleHitboxClient"
+    ]
+  },
+  "mixins": [
+    "invisible-hitbox.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
